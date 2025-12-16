@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444701284390",
+    "project_id": "my-flutter-instagram-clone",
+    "storage_bucket": "my-flutter-instagram-clone.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444701284390:android:a2867d350948505f1faee7",
+        "android_client_info": {
+          "package_name": "com.example.flutter_instagram_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdvAhf23G1syKX5GWKqO3vFqdJoz3koF4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

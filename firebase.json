@@ -1,0 +1,3 @@
+{"functions": {
+    "source": "functions"
+  },"flutter":{"platforms":{"android":{"default":{"projectId":"my-flutter-instagram-clone","appId":"1:444701284390:android:a2867d350948505f1faee7","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"my-flutter-instagram-clone","configurations":{"android":"1:444701284390:android:a2867d350948505f1faee7","ios":"1:444701284390:ios:59bb2805926901481faee7","macos":"1:444701284390:ios:59bb2805926901481faee7","web":"1:444701284390:web:053689850c8ede121faee7","windows":"1:444701284390:web:e36a3b0d8c9c24081faee7"}}}}}}
